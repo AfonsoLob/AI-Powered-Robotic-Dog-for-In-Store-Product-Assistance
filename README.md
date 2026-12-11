@@ -7,7 +7,7 @@ A Unitree Go2 Pro robot dog that helps customers find products. A Gemini agent w
 
 ### Demo
 
-[![Demo: web chat, robot camera and third-person view side by side](docs/images/demo_poster.jpg)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/b40fad84-3dab-4b09-84a7-3e3fcac7961d
 
 *Click to watch the 2.5-minute lab demo. I play the customer and type requests into the development chat: a programming book, a backpack, a suitcase, then something to drink. The robot finds each one and walks to it. On the left is the web chat, in the middle the robot's camera and discovery log, and on the right a third-person view.*
 
