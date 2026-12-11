@@ -143,7 +143,7 @@ These are 19 runs, not counting the time the robot spends walking.
 
 ![Latency per phase, median and P95: LLM planning 1.55 s / 2.59 s, retrieval 0.21 s / 0.26 s, visual close-in 7.87 s / 18.99 s, arrival reply 1.20 s / 2.94 s](docs/images/latency.png)
 
-A warm product lookup (embedding plus vector search) takes 214 ms at the median, so the agent knows where to go in under two seconds. The arrival-reply LLM call has a median of 1.1 s and a P95 of 2.9 s. The first lookup after the server starts takes 15-25 s because the embedding model loads on demand. That only happens once, so it's left out of the numbers above. Overall, the robot walking takes far longer than any of the inference.
+A warm product lookup (embedding plus vector search) takes 214 ms at the median, so the agent knows where to go in under two seconds. The arrival-reply LLM call is quick because the prompt is short and no tools are called. The first lookup after the server starts takes 15-25 s because the embedding model loads on demand. That only happens once, so it's left out of the numbers above. Overall, the robot walking takes far longer than any of the inference.
 
 ### What the numbers say
 
